@@ -5,9 +5,9 @@ compatibility:
     "7": 7.x
 description: Atomic locks (mutex) for AdonisJS applications
 icon: adonis.png
-lastCommitAt: 2026-09-13T05:34:29Z
-lastReleaseAt: 2026-02-25T09:27:23.882Z
-latestNpmVersion: 2.1.0
+lastCommitAt: 2026-11-19T10:19:08Z
+lastReleaseAt: 2026-11-19T10:20:23.844Z
+latestNpmVersion: 2.1.1
 name: lock
 npm: "@adonisjs/lock"
 repo: adonisjs/lock

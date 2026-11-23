@@ -7,9 +7,9 @@ description: File and media management, featuring image transformations and
   video, PDF and document thumbnails.
 github: https://github.com/batosai/adonis-attachment
 icon: jrmc.svg
-lastCommitAt: 2026-10-21T21:50:39Z
-lastReleaseAt: 2026-07-05T08:46:30.803Z
-latestNpmVersion: 5.2.1
+lastCommitAt: 2026-11-18T23:24:39Z
+lastReleaseAt: 2026-11-18T23:30:45.558Z
+latestNpmVersion: 5.2.2
 maintainers:
   - github: batosai
     name: batosai

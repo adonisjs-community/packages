@@ -8,7 +8,7 @@ description: "AdonisJS OIDC/OAuth2 provider (Identity Provider) toolkit:
 directory: packages/authkit-server
 github: https://github.com/DavideCarvalho/adonis-agora-authkit
 icon: agora.svg
-lastCommitAt: 2026-11-16T14:13:03Z
+lastCommitAt: 2026-11-23T16:52:58Z
 lastReleaseAt: 2026-11-11T02:31:23.517Z
 latestNpmVersion: 0.90.2
 maintainers:

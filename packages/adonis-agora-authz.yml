@@ -8,7 +8,7 @@ description: Bouncer-integrated, DB-backed RBAC for AdonisJS — roles,
 directory: packages/core
 github: https://github.com/DavideCarvalho/adonis-agora-authz
 icon: agora.svg
-lastCommitAt: 2026-11-16T13:14:35Z
+lastCommitAt: 2026-11-23T04:50:33Z
 lastReleaseAt: 2026-11-11T01:49:32.151Z
 latestNpmVersion: 0.20.2
 maintainers:
