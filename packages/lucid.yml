@@ -6,9 +6,9 @@ compatibility:
 description: SQL ORM built on top of Active Record pattern
 github: https://github.com/adonisjs/lucid
 icon: lucid.svg
-lastCommitAt: 2026-11-19T06:56:02Z
-lastReleaseAt: 2026-11-19T06:59:09.932Z
-latestNpmVersion: 22.5.0
+lastCommitAt: 2026-11-27T09:43:08Z
+lastReleaseAt: 2026-11-27T09:47:16.971Z
+latestNpmVersion: 22.5.1
 name: lucid
 npm: "@adonisjs/lucid"
 repo: adonisjs/lucid

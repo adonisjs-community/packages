@@ -5,7 +5,7 @@ compatibility:
     "7": 7.x
 description: Rate limiting package for AdonisJS framework
 icon: adonis.png
-lastCommitAt: 2026-11-19T09:32:57Z
+lastCommitAt: 2026-11-27T05:57:25Z
 lastReleaseAt: 2026-11-19T09:34:34.754Z
 latestNpmVersion: 3.1.0
 name: rate-limiter

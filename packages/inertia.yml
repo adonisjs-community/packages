@@ -5,7 +5,7 @@ compatibility:
     "7": 7.x
 description: Official Inertia.js adapter for AdonisJS
 icon: inertia.png
-lastCommitAt: 2026-11-19T08:28:31Z
+lastCommitAt: 2026-11-27T06:35:30Z
 lastReleaseAt: 2026-11-19T08:35:39.538Z
 latestNpmVersion: 5.0.6
 name: inertia

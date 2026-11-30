@@ -5,7 +5,7 @@ compatibility:
     "7": 7.x
 description: Flydrive - Azure blob storage driver
 icon: azure.png
-lastCommitAt: 2026-11-19T07:25:53Z
+lastCommitAt: 2026-11-25T09:00:20Z
 lastReleaseAt: 2026-10-19T13:35:30.746Z
 latestNpmVersion: 2.1.0
 name: flydrive-azure

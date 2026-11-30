@@ -7,7 +7,7 @@ compatibility:
 description: Mail provider for adonis framework and has support for all common
   mailing services to send emails
 icon: adonis.png
-lastCommitAt: 2026-11-18T06:18:21Z
+lastCommitAt: 2026-11-27T07:57:50Z
 lastReleaseAt: 2026-11-18T06:19:36.870Z
 latestNpmVersion: 10.4.1
 name: mailer

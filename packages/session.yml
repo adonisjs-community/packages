@@ -6,7 +6,7 @@ compatibility:
     "7": 7.x
 description: Session provider for AdonisJS
 icon: adonis.png
-lastCommitAt: 2026-11-19T08:11:27Z
+lastCommitAt: 2026-11-27T08:06:27Z
 lastReleaseAt: 2026-11-19T08:13:03.290Z
 latestNpmVersion: 8.4.0
 name: session

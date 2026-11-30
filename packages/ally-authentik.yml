@@ -5,9 +5,9 @@ compatibility:
     "7": 7.x
 description: Authentik driver for AdonisJS Ally
 icon: goauthentik.png
-lastCommitAt: 2025-01-01T05:07:36Z
-lastReleaseAt: 2025-01-01T05:13:41.905Z
-latestNpmVersion: 2.0.0
+lastCommitAt: 2026-11-25T09:32:28Z
+lastReleaseAt: 2026-11-25T09:35:33.331Z
+latestNpmVersion: 2.1.0
 name: ally-authentik
 npm: adonis-ally-authentik
 repo: alfianazizi/ally-driver-authentik

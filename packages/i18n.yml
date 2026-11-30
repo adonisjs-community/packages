@@ -6,9 +6,9 @@ compatibility:
     "7": 7.x
 description: Internationalization for AdonisJS apps
 icon: adonis.png
-lastCommitAt: 2026-06-02T07:29:20Z
-lastReleaseAt: 2026-06-02T07:29:20.267Z
-latestNpmVersion: 3.0.1
+lastCommitAt: 2026-11-27T09:39:32Z
+lastReleaseAt: 2026-11-27T09:42:09.653Z
+latestNpmVersion: 3.0.2
 name: i18n
 npm: "@adonisjs/i18n"
 repo: adonisjs/i18n#develop

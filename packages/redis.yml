@@ -6,7 +6,7 @@ compatibility:
     "7": 7.x
 description: AdonisJS addon for Redis
 icon: redis.png
-lastCommitAt: 2026-09-02T13:01:05Z
+lastCommitAt: 2026-11-27T06:36:10Z
 lastReleaseAt: 2026-09-02T13:01:04.701Z
 latestNpmVersion: 11.0.0
 name: redis

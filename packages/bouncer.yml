@@ -6,7 +6,7 @@ compatibility:
     "7": 7.x
 description: Authorization layer for AdonisJS
 icon: adonis.png
-lastCommitAt: 2026-10-14T17:55:20Z
+lastCommitAt: 2026-11-27T06:33:59Z
 lastReleaseAt: 2026-08-21T06:28:26.758Z
 latestNpmVersion: 4.0.1
 name: bouncer

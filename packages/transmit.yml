@@ -5,7 +5,7 @@ compatibility:
     "7": 7.x
 description: A Server-Sent-Event module bringing real-time capabilities to AdonisJS.
 icon: adonis.png
-lastCommitAt: 2026-11-19T10:09:15Z
+lastCommitAt: 2026-11-27T05:57:49Z
 lastReleaseAt: 2026-11-19T10:10:51.821Z
 latestNpmVersion: 3.0.3
 name: transmit
