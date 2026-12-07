@@ -6,9 +6,9 @@ compatibility:
 description: AdonisJS MCP - MCP server for your AdonisJS applications.
 github: https://github.com/batosai/adonis-mcp
 icon: jrmc.svg
-lastCommitAt: 2026-08-30T13:34:42Z
-lastReleaseAt: 2026-11-11T20:02:30.376Z
-latestNpmVersion: 2.0.1
+lastCommitAt: 2026-12-02T23:48:09Z
+lastReleaseAt: 2026-12-02T22:39:24.671Z
+latestNpmVersion: 2.0.2
 maintainers:
   - github: batosai
     name: batosai

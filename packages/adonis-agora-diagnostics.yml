@@ -8,7 +8,7 @@ description: A standard convention for @adonis-agora/* AdonisJS libs to emit
 directory: packages/core
 github: https://github.com/DavideCarvalho/adonis-agora-diagnostics
 icon: agora.svg
-lastCommitAt: 2026-11-30T06:08:11Z
+lastCommitAt: 2026-12-07T16:58:16Z
 lastReleaseAt: 2026-11-27T20:49:11.894Z
 latestNpmVersion: 1.0.1
 maintainers:

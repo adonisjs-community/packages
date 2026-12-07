@@ -8,7 +8,7 @@ description: Server-side query filtering/sorting/pagination for AdonisJS —
 directory: packages/core
 github: https://github.com/DavideCarvalho/adonis-agora-filter
 icon: agora.svg
-lastCommitAt: 2026-11-30T05:41:29Z
+lastCommitAt: 2026-12-07T17:14:02Z
 lastReleaseAt: 2026-11-27T01:49:17.651Z
 latestNpmVersion: 1.0.1
 maintainers:
