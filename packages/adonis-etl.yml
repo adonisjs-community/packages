@@ -7,9 +7,9 @@ description: AdonisJS ETL skaffold commands package - Generate ETL (Extract,
   Transform, Load) components for your AdonisJS applications.
 github: https://github.com/batosai/adonis-etl
 icon: jrmc.svg
-lastCommitAt: 2026-07-05T08:45:17Z
-lastReleaseAt: 2026-07-05T08:46:09.007Z
-latestNpmVersion: 1.0.3
+lastCommitAt: 2026-12-13T08:53:53Z
+lastReleaseAt: 2026-12-09T09:00:08.289Z
+latestNpmVersion: 1.0.4
 maintainers:
   - github: batosai
     name: batosai
