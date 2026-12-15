@@ -1,0 +1,15 @@
+category: Payment
+compatibility:
+  adonis:
+    "6": 6.x
+description: "Official AdonisJS v6 package for Paymos custodial crypto payment processing \u2014 HMAC-SHA256 API client, IoC service provider, Ace configure command, and fail-closed raw-body webhook middleware for USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 mainne"
+github: https://github.com/Paymos-labs/adonisjs-paymos
+icon: paymos.png
+maintainers:
+  - github: paymos-dev
+    name: Paymos Labs
+name: paymos
+npm: "@paymos/adonisjs"
+repo: Paymos-labs/adonisjs-paymos
+type: 3rd-party
+website: https://paymos.io/docs/server-sdks
