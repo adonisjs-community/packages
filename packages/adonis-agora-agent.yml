@@ -7,9 +7,9 @@ description: Governed, durable-backed AI agent (chat + tool-calling +
 directory: packages/adonis
 github: https://github.com/DavideCarvalho/adonis-agora-agent
 icon: agora.svg
-lastCommitAt: 2026-12-14T22:40:23Z
-lastReleaseAt: 2026-12-08T14:03:21.061Z
-latestNpmVersion: 1.3.0
+lastCommitAt: 2026-12-20T15:23:08Z
+lastReleaseAt: 2026-12-19T14:06:07.534Z
+latestNpmVersion: 1.4.0
 maintainers:
   - github: DavideCarvalho
     name: DavideCarvalho

@@ -9,9 +9,9 @@ description: Durable cross-app workflows for AdonisJS — deterministic replay
 directory: packages/adonis
 github: https://github.com/DavideCarvalho/adonis-agora-durable
 icon: agora.svg
-lastCommitAt: 2026-12-14T14:07:53Z
-lastReleaseAt: 2026-12-01T17:38:51.225Z
-latestNpmVersion: 1.6.0
+lastCommitAt: 2026-12-21T05:09:23Z
+lastReleaseAt: 2026-12-19T14:13:43.603Z
+latestNpmVersion: 1.8.0
 maintainers:
   - github: DavideCarvalho
     name: DavideCarvalho

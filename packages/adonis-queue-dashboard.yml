@@ -6,9 +6,9 @@ description: A standalone, read-only dashboard for @adonisjs/queue to inspect
   jobs and schedules across Redis and database drivers.
 github: https://github.com/batosai/adonis-queue-dashboard
 icon: jrmc.svg
-lastCommitAt: 2026-12-13T08:53:18Z
-lastReleaseAt: 2026-10-24T16:33:28.698Z
-latestNpmVersion: 0.4.0
+lastCommitAt: 2026-12-18T08:42:16Z
+lastReleaseAt: 2026-12-18T08:45:38.531Z
+latestNpmVersion: 0.5.0
 maintainers:
   - github: batosai
     name: batosai

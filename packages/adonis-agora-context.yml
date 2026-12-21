@@ -7,9 +7,9 @@ description: Shared AsyncLocalStorage context for AdonisJS — carries
 directory: packages/core
 github: https://github.com/DavideCarvalho/adonis-agora-context
 icon: agora.svg
-lastCommitAt: 2026-12-14T18:37:49Z
-lastReleaseAt: 2026-11-26T23:45:08.442Z
-latestNpmVersion: 1.0.0
+lastCommitAt: 2026-12-21T09:49:43Z
+lastReleaseAt: 2026-12-19T14:01:59.798Z
+latestNpmVersion: 1.1.0
 maintainers:
   - github: DavideCarvalho
     name: DavideCarvalho
