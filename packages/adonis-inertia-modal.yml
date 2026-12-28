@@ -5,9 +5,9 @@ compatibility:
 description: Backend-driven modals for Inertia.js on AdonisJS
 github: https://github.com/filipebraida/adonis-inertia-modal
 icon: inertia.png
-lastCommitAt: 2026-08-22T02:07:33Z
-lastReleaseAt: 2026-08-22T01:59:35.717Z
-latestNpmVersion: 1.0.0
+lastCommitAt: 2026-12-27T21:57:16Z
+lastReleaseAt: 2026-12-27T22:05:27.169Z
+latestNpmVersion: 1.2.0
 maintainers:
   - github: filipebraida
     name: filipebraida

@@ -7,9 +7,9 @@ description: "Lint for AdonisJS apps: architecture rules as ast-grep YAML and a
   message says how to fix it."
 github: https://github.com/filipebraida/eslint-config-adonis
 icon: eslint.png
-lastCommitAt: 2026-11-17T00:32:13Z
-lastReleaseAt: 2026-11-17T00:35:33.860Z
-latestNpmVersion: 0.6.2
+lastCommitAt: 2026-12-28T03:00:07Z
+lastReleaseAt: 2026-12-28T03:05:34.596Z
+latestNpmVersion: 0.11.0
 maintainers:
   - github: filipebraida
     name: filipebraida

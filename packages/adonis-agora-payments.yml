@@ -9,9 +9,9 @@ description: "Billing library for AdonisJS — 18 payment gateways behind one
 directory: packages/adonis
 github: https://github.com/DavideCarvalho/adonis-agora-payments
 icon: agora.svg
-lastCommitAt: 2026-12-21T10:38:37Z
-lastReleaseAt: 2026-12-19T13:59:53.731Z
-latestNpmVersion: 1.3.0
+lastCommitAt: 2026-12-28T14:56:11Z
+lastReleaseAt: 2026-12-22T22:28:14.664Z
+latestNpmVersion: 1.4.0
 maintainers:
   - github: DavideCarvalho
     name: DavideCarvalho

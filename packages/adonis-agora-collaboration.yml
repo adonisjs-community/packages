@@ -8,9 +8,9 @@ description: Collaborative editing (CRDT) for AdonisJS 7 — Yjs (Hocuspocus) an
 directory: packages/adonis
 github: https://github.com/DavideCarvalho/adonis-agora-collaboration
 icon: agora.svg
-lastCommitAt: 2026-12-21T06:16:44Z
-lastReleaseAt: 2026-12-20T02:37:47.254Z
-latestNpmVersion: 1.1.2
+lastCommitAt: 2026-12-28T08:41:25Z
+lastReleaseAt: 2026-12-23T05:32:47.528Z
+latestNpmVersion: 1.2.1
 maintainers:
   - github: DavideCarvalho
     name: DavideCarvalho

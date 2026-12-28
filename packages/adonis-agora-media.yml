@@ -10,9 +10,9 @@ description: Media-library for AdonisJS — owner collections (MIME whitelist,
 directory: packages/adonis
 github: https://github.com/DavideCarvalho/adonis-agora-media
 icon: agora.svg
-lastCommitAt: 2026-12-21T06:48:01Z
-lastReleaseAt: 2026-12-19T18:57:01.762Z
-latestNpmVersion: 1.2.1
+lastCommitAt: 2026-12-28T12:44:33Z
+lastReleaseAt: 2026-12-23T01:56:09.214Z
+latestNpmVersion: 1.2.3
 maintainers:
   - github: DavideCarvalho
     name: DavideCarvalho
